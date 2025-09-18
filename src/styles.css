@@ -1,0 +1,143 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+svg{
+    height: 2.5rem;
+    width: 2.5rem;
+    fill: currentColor; 
+    align-self: center;
+}
+
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.header-text {
+    font-size: 4.5rem;
+    font-weight: 700;
+    letter-spacing: 0.1rem;
+}
+
+.top-container {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("./images/restaurant.webp");
+    background-size: cover;
+    background-position: center;
+    width: 100vw;
+    height: 40vh;
+    color: white;
+    align-items: center;
+    min-height: 250px;
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-container {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.5rem;
+    letter-spacing: 2%;
+    font-weight: 600;
+    align-self: center;
+    justify-self: center;
+}
+header {
+    display: grid;
+    grid-template-columns: 1.2fr 5fr 1.2fr;
+}
+nav {
+    display: flex;
+    align-self: center;
+    gap: 0.25rem;
+    justify-self: center;
+}
+
+button {
+    border: none;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: 600;
+    background-color: transparent;
+    color: white;
+    width: 8rem;
+}
+
+button:hover {
+    text-decoration: underline;
+}
+
+.img-container {
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+}
+
+footer{
+    background-color: #121212;
+    height: 10rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.footer-content-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: 500;
+    gap: 1rem;
+    color: white;
+}
+
+.icon-container{
+    display: flex;
+    gap: 1rem;
+}
+
+.home-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+}
+.about-us-container {
+    display: grid;
+    grid-template-columns: minmax(150px, 1fr) minmax(200px, 1fr);
+    gap: 60px;
+    margin: 30px 0;
+    justify-items: center;
+}
+
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block; /* Removes extra space below the image */
+}
+
+.about-us-description-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 40px;
+    max-width: 600px;
+}
+
+.about-us-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.about-us-heading{
+    text-align: center;
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+
